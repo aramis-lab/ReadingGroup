@@ -6,6 +6,16 @@ We meet on Tuesday 15:00-16:30pm.
 
 ## Next meeting
 
+#### Jan 12: 15:00-16:30pm
+
+Crossing the Validation Crisis: Cross-Validation Reduces Benchmarking Variance Surprisingly Well 
+\
+Célestin Eve, Gaël Varoquaux, Thomas Moreau
+\
+[[`paper`](https://arxiv.org/pdf/2606.12552)]
+
+## Past meetings
+
 #### Dec 15: 15:00-16:30pm.
 
 Safety from Honesty in a Disinterested AI Predictor 
@@ -13,8 +23,6 @@ Safety from Honesty in a Disinterested AI Predictor
 Bengio et al, 2026
 \
 [[`paper`](https://arxiv.org/abs/2606.29657)]
-
-## Past meetings
 
 #### Nov 24: 15:00-16:30pm.
 Feature Selection in Generalized Linear models via the Lasso: To Scale or Not to Scale? \
